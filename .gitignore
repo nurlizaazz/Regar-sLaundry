@@ -15,6 +15,7 @@ uploads/*
 
 # Database backup
 database/*.sql
+!database/regar_laundry.sql
 
 # File sistem macOS
 .DS_Store
