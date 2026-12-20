@@ -1,0 +1,31 @@
+# Konfigurasi lokal
+config/database.php
+config/lokal.php
+.env
+.env.*
+!.env.example
+
+# Penyimpanan sementara
+storage/*
+!storage/.htaccess
+
+# Unggahan pengguna
+uploads/*
+!uploads/.htaccess
+
+# Database backup
+database/*.sql
+
+# File sistem macOS
+.DS_Store
+__MACOSX/
+._*
+
+# File editor
+.vscode/
+.idea/
+
+# File sementara dan backup
+*.log
+*.zip
+*.bak
