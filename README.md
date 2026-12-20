@@ -1,4 +1,4 @@
-=
+
 | Peran     | Email                  | Password       |
 |-----------|------------------------|----------------|
 | Owner     | owner@regar.test       | owner123       |
