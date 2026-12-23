@@ -4,15 +4,7 @@ Regar's Laundry merupakan sistem informasi berbasis web yang dikembangkan untuk 
 
 Project ini dikembangkan sebagai Final Project mata kuliah Rekayasa Perangkat Lunak, Program Studi D4 Teknologi Rekayasa Perangkat Lunak, Politeknik Negeri Medan.
 
-## Akun Demo
-
-| Peran | Email | Password |
-|-------|-------|----------|
-| Owner | owner@regar.test | owner123 |
-| Admin | admin@regar.test | admin123 |
-| Pelanggan | pelanggan@regar.test | pelanggan123 |
-
-## Tampilan Website (Mockup Figma)
+## Tampilan Website
 
 ### Beranda
 ![Beranda](assets/img/01-beranda.png)
@@ -43,3 +35,11 @@ Project ini dikembangkan sebagai Final Project mata kuliah Rekayasa Perangkat Lu
 
 ### Laporan Pendapatan
 ![Laporan](assets/img/09-laporan-owner.png)
+
+## Akun Demo
+
+| Peran | Email | Password |
+|-------|-------|----------|
+| Owner | owner@regar.test | owner123 |
+| Admin | admin@regar.test | admin123 |
+| Pelanggan | pelanggan@regar.test | pelanggan123 |
